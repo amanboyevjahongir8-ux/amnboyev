@@ -1,0 +1,16 @@
+:root{
+--bg:#0f1724;
+--card:#0b1220;
+--accent:#34d399;
+--muted:#94a3b8;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#071224 0%, #071a2a 100%);color:#e6eef8}
+.wrap{max-width:480px;margin:28px auto;padding:18px;text-align:center}
+h1{margin:6px 0;font-size:24px}
+.hint{color:var(--muted);margin:6px 0 12px}
+canvas{display:block;margin:0 auto;border-radius:12px;background:#111827;box-shadow:0 8px 30px rgba(2,6,23,0.7)}
+#ui{display:flex;justify-content:space-between;max-width:400px;margin:10px auto;color:var(--muted);}
+#gameState{font-weight:700;color:var(--accent)}
+@media (max-width:420px){canvas{width:92%}}
+
